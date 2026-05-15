@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HR部门新人学习门户 - 欢迎加入HR大家庭，一站式学习平台助你快速成长">
+  <title>HR新人学习站 - 欢迎加入HR大家庭</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== Navigation ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__logo">
+      <div class="navbar__logo-icon">HR</div>
+      <span>新人学习站</span>
+    </div>
+    <ul class="navbar__menu" id="navMenu">
+      <li><a href="#welcome" class="navbar__link active" data-page="welcome">首页</a></li>
+      <li><a href="#team" class="navbar__link" data-page="team">团队介绍</a></li>
+      <li><a href="#learning" class="navbar__link" data-page="learning">学习资料</a></li>
+      <li><a href="#tools" class="navbar__link" data-page="tools">常用工具</a></li>
+      <li><a href="#faq" class="navbar__link" data-page="faq">FAQ</a></li>
+    </ul>
+    <button class="navbar__toggle" id="navToggle" aria-label="菜单">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ========== Page 1: Welcome ========== -->
+  <section class="page active" id="page-welcome">
+    <div class="page__container">
+      <!-- Hero Section -->
+      <div class="hero">
+        <img src="images/hero-banner.png" alt="欢迎加入HR大家庭" class="hero__banner animate-in">
+        <h1 class="hero__title animate-in animate-in--delay-1">
+          欢迎加入<span>HR大家庭</span>！
+        </h1>
+        <p class="hero__desc animate-in animate-in--delay-2">
+          这里是你职业旅程的起点。我们为你准备了完整的学习路径和丰富的资源，帮助你快速融入团队、掌握技能、成为优秀的HR伙伴。
+        </p>
+      </div>
+
+      <!-- Learning Path Timeline -->
+      <h2 class="section-title" style="text-align: center;">你的成长路径</h2>
+      <p class="section-subtitle" style="text-align: center;">从新人到独当一面，每一步我们都陪着你</p>
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__dot">🌱</div>
+          <div>
+            <div class="timeline__label">第 1 周</div>
+            <div class="timeline__desc">熟悉环境与团队，了解公司文化</div>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot">📚</div>
+          <div>
+            <div class="timeline__label">第 2 周</div>
+            <div class="timeline__desc">学习核心业务流程和系统操作</div>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot">🚀</div>
+          <div>
+            <div class="timeline__label">第 1 个月</div>
+            <div class="timeline__desc">独立承担基础工作，持续学习</div>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__dot">⭐</div>
+          <div>
+            <div class="timeline__label">第 3 个月</div>
+            <div class="timeline__desc">独当一面，迎接转正</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Entry Cards -->
+      <h2 class="section-title" style="text-align: center;">快速入口</h2>
+      <p class="section-subtitle" style="text-align: center;">点击卡片快速跳转到你需要的内容</p>
+      <div class="quick-cards">
+        <div class="quick-card animate-in animate-in--delay-1" data-nav="team">
+          <div class="quick-card__icon">👥</div>
+          <h3 class="quick-card__title">团队介绍</h3>
+          <p class="quick-card__desc">认识你的伙伴们，了解团队结构</p>
+        </div>
+        <div class="quick-card animate-in animate-in--delay-2" data-nav="learning">
+          <div class="quick-card__icon">📖</div>
+          <h3 class="quick-card__title">学习资料</h3>
+          <p class="quick-card__desc">系统化的学习内容，助你快速上手</p>
+        </div>
+        <div class="quick-card animate-in animate-in--delay-3" data-nav="tools">
+          <div class="quick-card__icon">🔧</div>
+          <h3 class="quick-card__title">常用工具</h3>
+          <p class="quick-card__desc">日常工作必备的系统和平台</p>
+        </div>
+        <div class="quick-card animate-in animate-in--delay-4" data-nav="faq">
+          <div class="quick-card__icon">❓</div>
+          <h3 class="quick-card__title">常见问题</h3>
+          <p class="quick-card__desc">新人最关心的问题，都在这里</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Page 2: Team ========== -->
+  <section class="page" id="page-team">
+    <div class="page__container">
+      <h1 class="section-title">团队介绍</h1>
+      <p class="section-subtitle">认识我们的团队，找到你的伙伴</p>
+
+      <!-- Organization Chart -->
+      <div class="org-chart">
+        <div class="org-tree">
+          <div class="org-node org-node--root">HR部门负责人 - 张明</div>
+          <div class="org-connector"></div>
+          <div class="org-branches">
+            <div class="org-branch">
+              <div class="org-node">招聘组</div>
+            </div>
+            <div class="org-branch">
+              <div class="org-node">培训发展组</div>
+            </div>
+            <div class="org-branch">
+              <div class="org-node">薪酬绩效组</div>
+            </div>
+            <div class="org-branch">
+              <div class="org-node">员工关系组</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Team Members -->
+      <h2 class="section-title" style="font-size: var(--font-size-xl); margin-top: var(--space-2xl);">团队成员</h2>
+      <p class="section-subtitle">每一位伙伴都是你的支持者</p>
+      <div class="team-grid">
+        <div class="member-card">
+          <div class="member-card__avatar">张</div>
+          <div class="member-card__info">
+            <div class="member-card__name">张明</div>
+            <div class="member-card__role">HR总监</div>
+            <div class="member-card__bio">"让每个人在这里找到归属感"</div>
+            <div class="member-card__contact">📧 zhangming@company.com</div>
+          </div>
+        </div>
+        <div class="member-card">
+          <div class="member-card__avatar">李</div>
+          <div class="member-card__info">
+            <div class="member-card__name">李芳</div>
+            <div class="member-card__role">招聘经理</div>
+            <div class="member-card__bio">"找到对的人，是最开心的事"</div>
+            <div class="member-card__contact">📧 lifang@company.com</div>
+          </div>
+        </div>
+        <div class="member-card">
+          <div class="member-card__avatar">王</div>
+          <div class="member-card__info">
+            <div class="member-card__name">王大伟</div>
+            <div class="member-card__role">培训发展经理</div>
+            <div class="member-card__bio">"学习是终身的旅程，一起出发"</div>
+            <div class="member-card__contact">📧 wangdawei@company.com</div>
+          </div>
+        </div>
+        <div class="member-card">
+          <div class="member-card__avatar">刘</div>
+          <div class="member-card__info">
+            <div class="member-card__name">刘静</div>
+            <div class="member-card__role">薪酬绩效专家</div>
+            <div class="member-card__bio">"用数据说话，让价值被看见"</div>
+            <div class="member-card__contact">📧 liujing@company.com</div>
+          </div>
+        </div>
+        <div class="member-card">
+          <div class="member-card__avatar">陈</div>
+          <div class="member-card__info">
+            <div class="member-card__name">陈思</div>
+            <div class="member-card__role">员工关系专员</div>
+            <div class="member-card__bio">"做大家最信赖的倾听者"</div>
+            <div class="member-card__contact">📧 chensi@company.com</div>
+          </div>
+        </div>
+        <div class="member-card">
+          <div class="member-card__avatar">赵</div>
+          <div class="member-card__info">
+            <div class="member-card__name">赵阳</div>
+            <div class="member-card__role">招聘专员</div>
+            <div class="member-card__bio">"用热情连接每一位候选人"</div>
+            <div class="member-card__contact">📧 zhaoyang@company.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Page 3: Learning ========== -->
+  <section class="page" id="page-learning">
+    <div class="page__container">
+      <h1 class="section-title">学习资料</h1>
+      <p class="section-subtitle">系统化学习，成为专业的HR伙伴</p>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">全部</button>
+        <button class="filter-tab" data-filter="culture">公司文化</button>
+        <button class="filter-tab" data-filter="skill">HR专业技能</button>
+        <button class="filter-tab" data-filter="tool">工具使用</button>
+        <button class="filter-tab" data-filter="soft">软技能</button>
+      </div>
+
+      <!-- Learning Cards Grid -->
+      <div class="learning-grid" id="learningGrid">
+        <!-- 公司文化 -->
+        <div class="learning-card" data-category="culture">
+          <span class="learning-card__category learning-card__category--culture">公司文化</span>
+          <h3 class="learning-card__title">公司发展历程与愿景</h3>
+          <p class="learning-card__desc">了解公司从创立到现在的成长故事，理解我们的使命和愿景。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 30 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="culture">
+          <span class="learning-card__category learning-card__category--culture">公司文化</span>
+          <h3 class="learning-card__title">企业核心价值观解读</h3>
+          <p class="learning-card__desc">深入理解公司的核心价值观，以及如何在日常工作中践行。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 20 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="culture">
+          <span class="learning-card__category learning-card__category--culture">公司文化</span>
+          <h3 class="learning-card__title">员工行为准则手册</h3>
+          <p class="learning-card__desc">了解公司对员工的行为规范要求，包括商业道德和职业操守。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 45 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+
+        <!-- HR专业技能 -->
+        <div class="learning-card" data-category="skill">
+          <span class="learning-card__category learning-card__category--skill">HR专业技能</span>
+          <h3 class="learning-card__title">招聘流程全解析</h3>
+          <p class="learning-card__desc">从需求确认到offer发放，掌握完整的招聘流程和每一步的关键要点。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 60 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="skill">
+          <span class="learning-card__category learning-card__category--skill">HR专业技能</span>
+          <h3 class="learning-card__title">面试技巧与候选人评估</h3>
+          <p class="learning-card__desc">学习结构化面试方法，掌握STAR面试法和候选人评估矩阵。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 45 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="skill">
+          <span class="learning-card__category learning-card__category--skill">HR专业技能</span>
+          <h3 class="learning-card__title">劳动法基础知识</h3>
+          <p class="learning-card__desc">了解劳动合同法、社保政策等HR必备的法律知识。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 90 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="skill">
+          <span class="learning-card__category learning-card__category--skill">HR专业技能</span>
+          <h3 class="learning-card__title">绩效管理体系入门</h3>
+          <p class="learning-card__desc">理解OKR、KPI等绩效管理方法，学习如何设定和跟踪目标。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 50 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+
+        <!-- 工具使用 -->
+        <div class="learning-card" data-category="tool">
+          <span class="learning-card__category learning-card__category--tool">工具使用</span>
+          <h3 class="learning-card__title">OA系统操作指南</h3>
+          <p class="learning-card__desc">学习OA系统的日常操作，包括审批流程、公文管理等功能。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 30 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="tool">
+          <span class="learning-card__category learning-card__category--tool">工具使用</span>
+          <h3 class="learning-card__title">招聘管理系统使用手册</h3>
+          <p class="learning-card__desc">掌握招聘系统的简历管理、面试安排和数据统计功能。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 40 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="tool">
+          <span class="learning-card__category learning-card__category--tool">工具使用</span>
+          <h3 class="learning-card__title">Excel数据分析技巧</h3>
+          <p class="learning-card__desc">HR常用的Excel技巧，包括数据透视表、VLOOKUP等实用函数。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 60 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+
+        <!-- 软技能 -->
+        <div class="learning-card" data-category="soft">
+          <span class="learning-card__category learning-card__category--soft">软技能</span>
+          <h3 class="learning-card__title">高效沟通技巧</h3>
+          <p class="learning-card__desc">学习倾听、表达和反馈技巧，提升与候选人和同事的沟通效果。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 35 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="soft">
+          <span class="learning-card__category learning-card__category--soft">软技能</span>
+          <h3 class="learning-card__title">时间管理与优先级排序</h3>
+          <p class="learning-card__desc">掌握四象限法则和番茄工作法，学会高效管理多任务。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 25 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+        <div class="learning-card" data-category="soft">
+          <span class="learning-card__category learning-card__category--soft">软技能</span>
+          <h3 class="learning-card__title">职场邮件写作规范</h3>
+          <p class="learning-card__desc">学习专业的邮件写作技巧，包括格式规范、用词要求和常见模板。</p>
+          <div class="learning-card__meta">
+            <span class="learning-card__duration">⏱ 约 20 分钟</span>
+            <button class="learning-card__check" title="标记为已学完">✓</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Page 4: Tools ========== -->
+  <section class="page" id="page-tools">
+    <div class="page__container">
+      <h1 class="section-title">常用工具</h1>
+      <p class="section-subtitle">日常工作中你会用到的系统和平台</p>
+
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div class="tool-card__icon tool-card__icon--oa">📋</div>
+          <h3 class="tool-card__name">OA系统</h3>
+          <p class="tool-card__desc">日常审批、公文流转、通知公告，公司行政事务的一站式平台。</p>
+          <a href="#" class="tool-card__link">前往使用 →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card__icon tool-card__icon--attendance">⏰</div>
+          <h3 class="tool-card__name">考勤系统</h3>
+          <p class="tool-card__desc">打卡记录、请假申请、加班管理，掌握团队出勤情况。</p>
+          <a href="#" class="tool-card__link">前往使用 →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card__icon tool-card__icon--recruit">🎯</div>
+          <h3 class="tool-card__name">招聘平台</h3>
+          <p class="tool-card__desc">职位发布、简历管理、面试安排，一站式招聘管理工具。</p>
+          <a href="#" class="tool-card__link">前往使用 →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card__icon tool-card__icon--salary">💰</div>
+          <h3 class="tool-card__name">薪酬系统</h3>
+          <p class="tool-card__desc">工资核算、社保管理、个税申报，薪酬福利管理平台。</p>
+          <a href="#" class="tool-card__link">前往使用 →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card__icon tool-card__icon--training">🎓</div>
+          <h3 class="tool-card__name">培训平台</h3>
+          <p class="tool-card__desc">在线课程、培训报名、学习记录，持续提升专业能力。</p>
+          <a href="#" class="tool-card__link">前往使用 →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-card__icon tool-card__icon--knowledge">📚</div>
+          <h3 class="tool-card__name">知识库</h3>
+          <p class="tool-card__desc">政策文档、流程指南、最佳实践，团队知识沉淀中心。</p>
+          <a href="#" class="tool-card__link">前往使用 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Page 5: FAQ ========== -->
+  <section class="page" id="page-faq">
+    <div class="page__container">
+      <h1 class="section-title">常见问题</h1>
+      <p class="section-subtitle">新人最关心的问题，都在这里找到答案</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>试用期是多长时间？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              一般试用期为3个月。在试用期内，你的 Buddy 和直属上级会定期与你沟通，帮助你了解工作要求。试用期中期（第6周左右）会有一次中期反馈，帮助你了解自己的表现和改进方向。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>转正流程是怎样的？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              试用期结束前两周，HR会发送转正评估通知。你需要提交一份试用期工作总结，直属上级会填写评估表。通过评估后，HR会与你确认转正日期和正式薪酬方案。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>如何申请请假？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              通过OA系统提交请假申请。事假需提前1天申请，病假需在当天上午通知直属上级并在3天内补交申请。年假需提前5个工作日申请。所有假期需经直属上级审批后生效。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>报销流程是什么？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              在OA系统中提交报销申请，上传发票照片和相关证明材料。报销需在费用发生后30天内提交。审批流程为：直属上级→部门负责人→财务审核。通过后一般5个工作日内到账。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>团建活动一般怎么安排？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              部门每季度组织一次团建活动，由员工关系组负责策划。活动形式包括户外拓展、聚餐、主题派对等。每次活动前会征集大家的意见和偏好，鼓励新同学积极参与！
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>公司有哪些福利？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              公司福利包括：五险一金、补充商业保险、年度体检、带薪年假（入职首年5天）、节日礼品、生日礼金、免费下午茶、健身房补贴等。详细福利信息可在知识库中查阅《员工福利手册》。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>如何申请调岗或转部门？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              转正后满6个月可以申请内部转岗。需要先与现任上级沟通，再通过内部招聘平台申请目标岗位。HR会协调面试安排，通过后会协助办理调岗手续。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>加班有加班费吗？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              公司实行弹性工作制，鼓励提高工作效率。如确需加班，需提前在系统中提交加班申请并经上级审批。工作日加班可以调休，法定节假日加班按国家规定支付加班费。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>培训和学习有补贴吗？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              公司提供每人每年一定额度的学习发展基金，可用于购买书籍、参加外部培训或考取专业证书。使用前需提前申请并与上级确认学习计划。具体额度请咨询培训发展组。
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question">
+            <span>忘记打卡了怎么办？</span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <div class="faq-item__answer-content">
+              如果忘记打卡，请在3个工作日内通过考勤系统提交补卡申请，说明原因并经直属上级审批。每月允许补卡不超过3次。建议设置手机提醒来避免忘记打卡。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Buddy Card -->
+      <div class="buddy-card">
+        <h3 class="buddy-card__title">还有其他问题？</h3>
+        <p class="buddy-card__desc">别担心，你的 Buddy 随时可以帮助你解答疑惑、适应新环境</p>
+        <a href="#" class="buddy-card__btn">💬 联系你的 Buddy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <p>HR部门新人学习站 · 祝你在这里收获成长与快乐</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
